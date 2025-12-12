@@ -1,0 +1,56 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive data - DO NOT COMMIT
+config.py
+
+# Output files
+outputs/
+analysis_results/
+*.csv
+*_checkpoint.csv
+
+# Log files
+*.log
+rq1_errors.log
+rq2_errors.log
+sig_rq1_errors.log
+sig_rq2_errors.log
+
+# Cloned repositories
+repos/
+
+# SonarQube
+sonar-scanner/
+sonar-scanner-cli-*.zip
+.scannerwork/
+
+# Temporary/test files
+*.json
+!pyproject.json
+test_*.py
+libgd_Sig.json
+sonar_versions.txt
+sqale_results.csv
+sqale_rq2_results.csv

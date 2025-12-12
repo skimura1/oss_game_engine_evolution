@@ -1,0 +1,19 @@
+# OSS Game Engine Maintainability Analysis
+# Python Dependencies
+
+# Data processing
+pandas>=2.3.3
+
+# HTTP requests for GitHub API
+requests>=2.32.5
+
+# Code complexity analysis
+lizard>=1.17.10
+
+# Statistical analysis
+scipy>=1.16.3
+pymannkendall>=1.4.3
+
+# Visualization
+matplotlib>=3.10.7
+seaborn>=0.13.2
